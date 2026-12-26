@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "stopwatch:block/timer_button"
+    },
+    "powered=true": {
+      "model": "stopwatch:block/timer_button_on"
+    }
+  }
+}
